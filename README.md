@@ -4,20 +4,45 @@ A Pimcore 11+ bundle that provides project information from environment variable
 
 ## Features
 
-- Display project name from `PROJECT_NAME` environment variable
-- Show environment information (`APP_ENV`)
-- Automatic environment display (adds environment to name if not production)
-- Easy Twig integration with custom functions
+- 🏷️ Display project name from `PROJECT_NAME` environment variable
+- 🌍 Show environment information (`APP_ENV`)
+- 🔄 Automatic environment display (adds environment to name if not production)
+- 🎨 Easy Twig integration with custom functions
+- ⚡ Self-configuring services (no manual setup required)
 
 ## Installation
 
-### 1. Install via Composer
+### Option 1: Install from VCS Repository (Recommended)
+
+Add the repository to your `composer.json`:
+
+```json
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/vahadigital/pimcore-project-info-bundle"
+        }
+    ],
+    "require": {
+        "vahadigital/pimcore-project-info-bundle": "^1.0"
+    }
+}
+```
+
+Then install:
+
+```bash
+composer update vahadigital/pimcore-project-info-bundle
+```
+
+### Option 2: Install from Packagist (When available)
 
 ```bash
 composer require vahadigital/pimcore-project-info-bundle
 ```
 
-### 2. Enable the Bundle
+### Enable the Bundle
 
 Add the bundle to your `config/bundles.php`:
 
@@ -30,23 +55,9 @@ return [
 ];
 ```
 
-### 3. Configure Services
+**Note:** The bundle automatically registers its services via `DependencyInjection`. No manual service configuration needed!
 
-Create `config/services/project_info.yaml`:
-
-```yaml
-services:
-    VahaDigital\ProjectInfoBundle\Service\ProjectInfoService:
-        public: true
-
-    VahaDigital\ProjectInfoBundle\Twig\ProjectInfoExtension:
-        arguments:
-            - '@VahaDigital\ProjectInfoBundle\Service\ProjectInfoService'
-        tags:
-            - { name: twig.extension }
-```
-
-### 4. Clear Cache
+### 3. Clear Cache
 
 ```bash
 php bin/console cache:clear
@@ -140,6 +151,28 @@ pimcore-project-info-bundle/
 - Pimcore 11.0+
 - Twig 3.0+
 
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## Support
+
+- 🐛 **Issues:** [GitHub Issues](https://github.com/vahadigital/pimcore-project-info-bundle/issues)
+- 📧 **Email:** info@vahadigital.com
+- 🌐 **Website:** [Vaha Digital](https://vahadigital.com)
+
+## Changelog
+
+### v1.0.0
+- Initial release
+- Project name and environment display
+- Twig functions: `project_name()`, `project_display_name()`, `project_info()`
+- Automatic service configuration
+
 ## License
 
-MIT License
+MIT License - see [LICENSE](LICENSE) file for details.
