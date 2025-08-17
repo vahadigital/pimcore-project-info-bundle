@@ -1,0 +1,9 @@
+services:
+    VahaDigital\ProjectInfoBundle\Service\ProjectInfoService:
+        public: true
+
+    VahaDigital\ProjectInfoBundle\Twig\ProjectInfoExtension:
+        arguments:
+            - '@VahaDigital\ProjectInfoBundle\Service\ProjectInfoService'
+        tags:
+            - { name: twig.extension }
