@@ -15,7 +15,7 @@ A Pimcore 11+ bundle that provides project information from environment variable
 Install:
 
 ```bash
-composer update vahadigital/pimcore-project-info-bundle
+composer require vahadigital/pimcore-project-info-bundle
 ```
 
 
