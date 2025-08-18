@@ -12,35 +12,12 @@ A Pimcore 11+ bundle that provides project information from environment variable
 
 ## Installation
 
-### Option 1: Install from VCS Repository (Recommended)
-
-Add the repository to your `composer.json`:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/vahadigital/pimcore-project-info-bundle"
-        }
-    ],
-    "require": {
-        "vahadigital/pimcore-project-info-bundle": "^1.0"
-    }
-}
-```
-
-Then install:
+Install:
 
 ```bash
 composer update vahadigital/pimcore-project-info-bundle
 ```
 
-### Option 2: Install from Packagist (When available)
-
-```bash
-composer require vahadigital/pimcore-project-info-bundle
-```
 
 ### Enable the Bundle
 
