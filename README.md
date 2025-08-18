@@ -162,7 +162,7 @@ pimcore-project-info-bundle/
 ## Support
 
 - 🐛 **Issues:** [GitHub Issues](https://github.com/vahadigital/pimcore-project-info-bundle/issues)
-- 📧 **Email:** info@vahadigital.com
+- 📧 **Email:** dev@vahadigital.com
 - 🌐 **Website:** [Vaha Digital](https://vahadigital.com)
 
 ## Changelog
