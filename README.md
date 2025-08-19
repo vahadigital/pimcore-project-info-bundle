@@ -19,22 +19,9 @@ composer require vahadigital/pimcore-project-info-bundle
 ```
 
 
-### Enable the Bundle
+**Note:** The bundle automatically registers itself via Pimcore's auto-discovery. No manual bundle configuration needed!
 
-Add the bundle to your `config/bundles.php`:
-
-```php
-<?php
-
-return [
-    // ... other bundles
-    VahaDigital\ProjectInfoBundle\ProjectInfoBundle::class => ['all' => true],
-];
-```
-
-**Note:** The bundle automatically registers its services via `DependencyInjection`. No manual service configuration needed!
-
-### 3. Clear Cache
+### 2. Clear Cache
 
 ```bash
 php bin/console cache:clear
